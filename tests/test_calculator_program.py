@@ -10,6 +10,16 @@ def test_calculate_division():
 def test_calculate_unknown_operation():
     assert calculate(5, 5, 'unknown') == "Неизвестная операция."
 
+def test_calculate_multiplication():
+    assert calculate(2, 2, '*') == 4
+
+def test_calculate_substruction():
+    assert calculate(6, 3, '-') == 3
+
+def test_search_0():
+    assert calculate(6, 0, '/') == 'Ошибка: Деление на ноль.'
+
+
 '''
 Задача. В настоящий момент реализовано три unit-теста
 Проверяется корректность работы калькулятора для действий сложения, деления и неизвестной операции
